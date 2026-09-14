@@ -9,8 +9,9 @@ import Header from "@/components/Header";
 const inter = Inter({ subsets: ["latin"], weight: "400" });
 
 export const metadata: Metadata = {
-  title: "Pixelix - A Pixelfed Client",
-  description: "Homepage of the Pixelfed client Pixelix",
+  title: "Pixelix for Pixelfed and Vernissage",
+  description:
+    "An open source client for the Fediverse services Pixelfed and Vernissage",
   alternates: {
     canonical: "https://app.pixelix.social",
   },
@@ -26,13 +27,12 @@ const jsonLd: WithContext<MobileApplication> = {
   name: "Pixelix",
   offers: {
     "@type": "Offer",
-    price: 2.0,
-    priceCurrency: "EUR",
+    price: 0,
   },
   image: [
-    "https://github.com/ghostbyte-dev/pixelix/blob/59fa74d084bb78aea16d5a7ef5321b10bd8ff352/github-image.png",
+    "https://raw.githubusercontent.com/ghostbyte-dev/pixelix/5687e50de0f986d5d043d58d2518740c3ef0e0c6/assets/pixelix_screenshots.png",
   ],
-  applicationCategory: ["social media", ""],
+  applicationCategory: ["SocialNetworkingApplication"],
   aggregateRating: {
     "@type": "AggregateRating",
     ratingCount: 70,
@@ -44,8 +44,16 @@ const jsonLd: WithContext<MobileApplication> = {
   installUrl: [
     "https://play.google.com/store/apps/details?id=com.daniebeler.pfpixelix",
     "https://apps.apple.com/us/app/id6743839819",
+    "https://f-droid.org/packages/com.daniebeler.pfpixelix/",
+    "https://apt.izzysoft.de/fdroid/index/apk/com.daniebeler.pfpixelix",
+    "https://github.com/ghostbyte-dev/pixelix/releases",
   ],
   url: "https://app.pixelix.social",
+  publisher: {
+    "@type": "Organization",
+    name: "Ghostbyte",
+    url: "https://ghostbyte.dev",
+  },
   author: [
     {
       "@type": "Person",
@@ -58,9 +66,9 @@ const jsonLd: WithContext<MobileApplication> = {
   ],
   sameAs: [
     "https://github.com/ghostbyte-dev/pixelix",
+    "https://ghostbyte.dev/work/pixelix",
     "https://mastodon.social/@Pixelix",
-    "https://f-droid.org/de/packages/com.daniebeler.pfpixelix/",
-    "https://apt.izzysoft.de/fdroid/index/apk/com.daniebeler.pfpixelix",
+    "https://pixelfed.social/pixelix",
   ],
 };
 
