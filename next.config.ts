@@ -1,5 +1,5 @@
-import { withPlausibleProxy } from "next-plausible";
+const nextConfig = {
+  output: "export",
+};
 
-export default withPlausibleProxy({
-  src: "https://plausible.ghostbyte.dev/js/script.hash.outbound-links.js",
-})({});
+export default nextConfig;

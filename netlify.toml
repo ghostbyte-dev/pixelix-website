@@ -1,0 +1,15 @@
+[build]
+  command = "npm run build"
+  publish = "out"
+
+[[redirects]]
+  from = "/js/script.js"
+  to = "https://plausible.ghostbyte.dev/js/script.hash.outbound-links.js"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/api/event"
+  to = "https://plausible.ghostbyte.dev/api/event"
+  status = 200
+  force = true

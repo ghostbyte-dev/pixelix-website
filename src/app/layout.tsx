@@ -93,8 +93,10 @@ export default function RootLayout({
         />
 
         <PlausibleProvider
+          src="/js/script.js"
           init={{
             hashBasedRouting: true,
+            endpoint: "/api/event",
           }}
         >
           <Header />
