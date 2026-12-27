@@ -6,5 +6,5 @@ const nextConfig: NextConfig = {
 };
 
 export default withPlausibleProxy({
-  src: "https://plausible.ghostbyte.dev/js/script.hash.outbound-links.js",
+  src: "https://plausible.ghostbyte.dev/js/pa-0QfJNglqR5UImXzZUJcq7.js",
 })(nextConfig);
