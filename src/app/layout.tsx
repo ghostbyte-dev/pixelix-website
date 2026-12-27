@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Inter } from "next/font/google";
 import "./globals.css";
 import PlausibleProvider from "next-plausible";
+import type { ScriptHTMLAttributes } from "react";
 import type { MobileApplication, WithContext } from "schema-dts";
 import Footer from "@/components/Footer";
 import Header from "@/components/Header";
@@ -93,11 +94,15 @@ export default function RootLayout({
         />
 
         <PlausibleProvider
-          src="/js/script.js"
           init={{
             hashBasedRouting: true,
-            endpoint: "/api/event",
           }}
+          // The self-hosted script reads the site from data-domain, not init()
+          scriptProps={
+            {
+              "data-domain": "app.pixelix.social",
+            } as ScriptHTMLAttributes<HTMLScriptElement>
+          }
         >
           <Header />
 

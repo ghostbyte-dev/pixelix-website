@@ -25,7 +25,7 @@ Pixelix Github: [github.com/ghostbyte-dev/pixelix](https://github.com/ghostbyte-
 - [Next.js](https://nextjs.org/) – React framework for production.
 - [Tailwind CSS](https://tailwindcss.com/) – Utility-first CSS framework.
 - [TypeScript](https://www.typescriptlang.org/) – Strongly-typed JavaScript.
-- [Netlify](https://www.netlify.com/) – Static hosting and deployment.
+- [Docker](https://www.docker.com/) – Self-hosted deployment.
 
 <br>
 
@@ -51,9 +51,8 @@ npm run dev
 
 ## Deployment
 
-`npm run build` creates a static export in `out/`. Netlify publishes this
-directory using the configuration in `netlify.toml`, including CDN proxy rules
-for Plausible analytics.
+Pushing to `main` builds the Docker image and deploys it to our own server. The
+Next.js server also proxies Plausible analytics (see `next.config.ts`).
 
 <br>
 
