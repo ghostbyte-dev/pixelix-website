@@ -1,4 +1,5 @@
 import Link from "next/link";
+import WebAppButton from "./WebAppButton";
 
 export default function DownloadSection() {
   return (
@@ -22,11 +23,11 @@ export default function DownloadSection() {
             Ready to Join the Fediverse?
           </h2>
           <p className="text-xl mb-10 max-w-2xl mx-auto">
-            Download Pixelix today and start sharing your photos with the
-            federated networks Pixelfed and Vernissage.
+            Download Pixelix or open it in your browser and start sharing your
+            photos with the federated networks Pixelfed and Vernissage.
           </p>
 
-          <div className="flex flex-col sm:flex-row justify-center items-center gap-6 mb-10">
+          <div className="flex flex-col sm:flex-row sm:flex-wrap justify-center items-center gap-6 mb-10 max-w-xl mx-auto">
             <div className="transition-all duration-300 hover:shadow-lg hover:-translate-y-1">
               <Link
                 href="https://play.google.com/store/apps/details?id=com.daniebeler.pfpixelix"
@@ -68,6 +69,8 @@ export default function DownloadSection() {
                 />
               </Link>
             </div>
+
+            <WebAppButton />
           </div>
 
           {/* Stats */}

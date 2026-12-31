@@ -1,4 +1,5 @@
 import Link from "next/link";
+import WebAppButton from "./WebAppButton";
 
 export default function () {
   return (
@@ -45,14 +46,14 @@ export default function () {
             </h1>
 
             <p className="text-xl md:text-2xl mb-8 text-black/80 max-w-xl">
-              The ultimate Pixelfed and Vernissage experience for Android and
-              iOS.{" "}
+              The ultimate Pixelfed and Vernissage experience for Android, iOS
+              and the web.{" "}
               <span className="font-bold">
                 Your photos. Your network. Your way.
               </span>
             </p>
 
-            <div className="flex gap-4 flex-col sm:flex-row justify-center items-center lg:justify-start mb-8">
+            <div className="flex gap-4 flex-col sm:flex-row sm:flex-wrap justify-center items-center lg:justify-start mb-8">
               <div className="transition-all duration-300 hover:shadow-lg hover:-translate-y-1">
                 <Link
                   href="https://play.google.com/store/apps/details?id=com.daniebeler.pfpixelix"
@@ -94,6 +95,8 @@ export default function () {
                   />
                 </Link>
               </div>
+
+              <WebAppButton />
             </div>
 
             <div className="flex items-center gap-4 justify-center lg:justify-start">

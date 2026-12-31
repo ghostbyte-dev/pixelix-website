@@ -48,6 +48,14 @@ export default function Header() {
         >
           Donate
         </Link>
+        <Link
+          href="https://web.pixelix.social"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="font-medium hover:text-lime-900 transition-colors"
+        >
+          Web App
+        </Link>
       </nav>
       <div>
         <Link

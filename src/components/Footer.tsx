@@ -23,7 +23,8 @@ export default function Footer() {
               <h3 className="text-3xl font-bold">Pixelix</h3>
             </div>
             <p className="mb-8 text-zinc-400 text-lg">
-              An open-source Android and iOS client for Pixelfed and Vernissage.
+              An open-source Android, iOS and web client for Pixelfed and
+              Vernissage.
             </p>
             <div className="flex gap-4">
               <Link
@@ -67,6 +68,16 @@ export default function Footer() {
                     className="text-zinc-400 hover:text-white transition-colors flex items-center gap-2 group"
                   >
                     Download
+                  </Link>
+                </li>
+                <li>
+                  <Link
+                    href="https://web.pixelix.social"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="text-zinc-400 hover:text-white transition-colors flex items-center gap-2 group"
+                  >
+                    Web App
                   </Link>
                 </li>
               </ul>
